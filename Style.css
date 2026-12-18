@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#home{
+    background-color: #FFF8F0;
+    text-emphasis-color : hsl(18, 17%, 15%);
+    accent-color: #E67E22;
+}
+.food-item{
+    display:flex;
+    height: 100px;
+    width: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.food-details h3{
+    font-size: 22px;
+    color: #333;
+}
+.food-details p{
+    font-size: 18px;
+    color : #E67E22;
+    font-weight: bold;
+}
+.food-container{
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    margin: 20px;
+}
+.main-image{
+    display: flex;
+    height :200%;
+    width: 200%;
+}
