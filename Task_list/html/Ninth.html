@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration Form</title>
+
+    
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>Event Registration</h1>
+        <p>Register yourself for our upcoming event.</p>
+
+        <form id="eventForm" novalidate>
+
+            <!-- Full Name -->
+            <label for="name">Full Name:</label>
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your full name"
+                required
+            >
+            <div class="error" id="nameError"></div>
+
+            <!-- Email -->
+            <label for="email">Email Address:</label>
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+            >
+            <div class="error" id="emailError"></div>
+
+            <!-- Phone -->
+            <label for="phone">Phone Number:</label>
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Enter 10 digit phone number"
+                required
+            >
+            <div class="error" id="phoneError"></div>
+
+            <!-- Event -->
+            <label for="event">Select Event:</label>
+            <select id="event" required>
+                <option value="">Choose an event</option>
+                <option value="web">Web Development Workshop</option>
+                <option value="java">Java Programming</option>
+                <option value="ai">Artificial Intelligence</option>
+                <option value="coding">Coding Competition</option>
+            </select>
+            <div class="error" id="eventError"></div>
+
+            <!-- Date -->
+            <label for="date">Event Date:</label>
+            <input type="date" id="date" required>
+            <div class="error" id="dateError"></div>
+
+            <!-- Gender -->
+            <label>Gender:</label>
+
+            <div class="gender">
+                <input type="radio" id="male" name="gender" value="Male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender" value="Other">
+                <label for="other">Other</label>
+            </div>
+
+            <div class="error" id="genderError"></div>
+
+            <!-- Terms -->
+            <div class="terms">
+                <input type="checkbox" id="terms">
+                <label for="terms">I accept Terms & Conditions</label>
+            </div>
+
+            <div class="error" id="termsError"></div>
+
+            <!-- Submit -->
+            <button type="submit">Register Now</button>
+
+            <div class="success" id="successMessage"></div>
+
+        </form>
+
+    </main>
+
+
+
+</body>
+</html>
